@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hisaab - Split expenses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Hisaab</h1>
+    <p class="sub">Split expenses with your squad.</p>
+
+    <section>
+      <h2>Group</h2>
+      <div class="row">
+        <select id="groupSelect" aria-label="Choose group"></select>
+        <button id="deleteGroup" class="ghost" type="button">Delete</button>
+      </div>
+      <form id="groupForm" class="row">
+        <input id="groupName" placeholder="New group, e.g. Goa trip" required maxlength="30">
+        <button>Create</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>People</h2>
+      <form id="personForm" class="row">
+        <input id="personName" placeholder="Name" required maxlength="20">
+        <button>Add</button>
+      </form>
+      <ul id="peopleList" class="chips"></ul>
+    </section>
+
+    <section>
+      <h2 id="formTitle">Add expense</h2>
+      <form id="expenseForm">
+        <input id="desc" placeholder="What was it for?" required maxlength="40">
+        <input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount (₹)" required>
+        <label>Paid by <select id="paidBy" required></select></label>
+        <fieldset>
+          <legend>Split equally between</legend>
+          <div id="sharedBy" class="chips"></div>
+        </fieldset>
+        <p id="error" role="alert"></p>
+        <div class="row">
+          <button id="saveExpense">Add expense</button>
+          <button id="cancelEdit" class="ghost" type="button" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Expenses</h2>
+      <ul id="expenseList" class="list"></ul>
+    </section>
+
+    <section>
+      <h2>Settle up</h2>
+      <ul id="settleList" class="list"></ul>
+    </section>
+  </main>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

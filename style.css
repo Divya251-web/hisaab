@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f4f8; color: #1c1d26; }
+main { max-width: 560px; margin: auto; padding: 16px; }
+h1 { margin-bottom: 0; color: #4f46e5; }
+h2 { margin-top: 0; font-size: 1.05rem; }
+.sub { margin-top: 4px; color: #666; }
+section { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+.row { display: flex; gap: 8px; margin-top: 8px; }
+.row input, .row select { flex: 1; min-width: 0; }
+input, select, button { font: inherit; padding: 10px; border-radius: 8px; border: 1px solid #ccd; }
+#expenseForm > input, #expenseForm select { width: 100%; margin-bottom: 8px; }
+button { background: #4f46e5; color: #fff; border: 0; cursor: pointer; }
+button.ghost { background: #eceafd; color: #3730a3; }
+fieldset { border: 1px solid #ccd; border-radius: 8px; }
+ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li, .chips label { background: #eceafd; border-radius: 20px; padding: 6px 12px; }
+.chips li button { background: none; color: #3730a3; padding: 0 0 0 8px; }
+.list li { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #eee; }
+.list span { flex: 1; overflow-wrap: anywhere; }
+.list button { padding: 6px 10px; }
+#error { color: #b91c1c; margin: 8px 0 0; }
